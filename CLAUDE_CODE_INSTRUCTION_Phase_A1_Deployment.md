@@ -127,6 +127,6 @@ After Cloudflare deploys (typically 1–3 minutes after connecting), verify:
 
 Report:
 1. GitHub repository URL
-2. Cloudflare Pages deployment URL (e.g. `https://fertile-works-website.pages.dev`)
+2. Cloudflare Pages deployment URL (e.g. `https://fertile-works.pages.dev`)
 3. All seven deployment verification checks passed / failed
 4. Any errors encountered and how they were resolved
