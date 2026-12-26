@@ -33,5 +33,8 @@ Phase A shipped). The docs are `.docx` (binary) — edit with `python-docx`, not
   dependencies are the security boundary. Enforce tenant/landlord data isolation server-side.
 - **Labels:** "Owner Login" is the client-facing term for the landlord portal — do not rename
   without confirming with Fertile Works.
+- **Type-check:** run `npx tsc --noEmit -p tsconfig.app.json`, then the same with
+  `tsconfig.node.json`. Plain `npx tsc --noEmit` checks no files here (the root
+  `tsconfig.json` has `"files": []`), and `npm run build` does not type-check.
 - **Completion honesty:** report what was actually run (tsc / eslint / build / browser checks),
   what was not, and known gaps — in the same session, not carried from memory.
