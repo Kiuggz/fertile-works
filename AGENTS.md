@@ -14,8 +14,9 @@ After completing a phase or making any material change, **update both main docs 
 `planning/` in the same change**:
 - **`Website_Portal_MDD_v1.docx`** — phase roadmap/status tables, component inventory,
   key design decisions.
-- **`Website_Portal_Execution_Guide_v1.docx`** — Phase Tracker status, per-gate
-  "Date Cleared" log, and acceptance-criteria results.
+- **`Website_Portal_Execution_Guide_v1.1.docx`** — Phase Tracker status, per-gate
+  "Date Cleared" log, and acceptance-criteria results. (`planning/Archive/` holds
+  superseded copies; don't edit those.)
 
 Do not leave the docs claiming an earlier state than the code (e.g. "Phase A pending" after
 Phase A shipped). The docs are `.docx` (binary) — edit with `python-docx`, not a text editor.

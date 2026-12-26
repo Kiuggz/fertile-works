@@ -16,7 +16,7 @@ the original Lovable project so it can be developed independently).
 
 The governing design docs live in [`planning/`](planning/):
 - `Website_Portal_MDD_v1.docx` — Master Design Document
-- `Website_Portal_Execution_Guide_v1.docx` — Phase Execution Guide
+- `Website_Portal_Execution_Guide_v1.1.docx` — Phase Execution Guide
 - `Website_Portal_Component_Docstrings.md` — per-file docstrings
 
 ## Getting started

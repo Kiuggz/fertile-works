@@ -49,12 +49,12 @@ If no remote exists, proceed to Step 3.
 **You need the GitHub repository URL before running this step.**
 If you do not have it yet, pause here and ask:
 > "Please provide the GitHub repository URL for the Fertile Works website
-> (e.g. https://github.com/YOUR-USERNAME/fertile-works-website.git)"
+> (e.g. https://github.com/YOUR-USERNAME/fertile-works.git)"
 
 Once you have the URL:
 
 ```cmd
-git remote add origin https://github.com/YOUR-USERNAME/fertile-works-website.git
+git remote add origin https://github.com/YOUR-USERNAME/fertile-works.git
 git branch -M main
 git push -u origin main
 ```
@@ -72,7 +72,7 @@ Cloudflare Pages manually via the Cloudflare dashboard:
 |---|---|
 | Service | Cloudflare Pages |
 | Git provider | GitHub |
-| Repository | fertile-works-website |
+| Repository | fertile-works |
 | Production branch | main |
 | Framework preset | None |
 | Build command | `npm run build` |
@@ -128,5 +128,5 @@ After Cloudflare deploys (typically 1–3 minutes after connecting), verify:
 Report:
 1. GitHub repository URL
 2. Cloudflare Pages deployment URL (e.g. `https://fertile-works-website.pages.dev`)
-3. All six deployment verification checks passed / failed
+3. All seven deployment verification checks passed / failed
 4. Any errors encountered and how they were resolved
