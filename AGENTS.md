@@ -14,8 +14,9 @@ After completing a phase or making any material change, **update both main docs 
 `planning/` in the same change**:
 - **`Website_Portal_MDD_v1.docx`** — phase roadmap/status tables, component inventory,
   key design decisions.
-- **`Website_Portal_Execution_Guide_v1.docx`** — Phase Tracker status, per-gate
-  "Date Cleared" log, and acceptance-criteria results.
+- **`Website_Portal_Execution_Guide_v1.1.docx`** — Phase Tracker status, per-gate
+  "Date Cleared" log, and acceptance-criteria results. (`planning/Archive/` holds
+  superseded copies; don't edit those.)
 
 Do not leave the docs claiming an earlier state than the code (e.g. "Phase A pending" after
 Phase A shipped). The docs are `.docx` (binary) — edit with `python-docx`, not a text editor.
@@ -32,5 +33,8 @@ Phase A shipped). The docs are `.docx` (binary) — edit with `python-docx`, not
   dependencies are the security boundary. Enforce tenant/landlord data isolation server-side.
 - **Labels:** "Owner Login" is the client-facing term for the landlord portal — do not rename
   without confirming with Fertile Works.
+- **Type-check:** run `npx tsc --noEmit -p tsconfig.app.json`, then the same with
+  `tsconfig.node.json`. Plain `npx tsc --noEmit` checks no files here (the root
+  `tsconfig.json` has `"files": []`), and `npm run build` does not type-check.
 - **Completion honesty:** report what was actually run (tsc / eslint / build / browser checks),
   what was not, and known gaps — in the same session, not carried from memory.
